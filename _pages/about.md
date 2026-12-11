@@ -33,6 +33,7 @@ If you are interested in pushing the boundaries of generative AI, please reach o
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 [THA](https://arxiv.org/pdf/2306.04579) is accepted to JIVP (Journal on Image and Video Processing)
 - *2026.02*: &nbsp;🎉🎉 [LocalDPO](https://arxiv.org/pdf/2601.04068) is accepted to CVPR 2026
 - *2026.01*: &nbsp;🎉🎉 [LaCon](https://arxiv.org/abs/2305.11520) is accepted to TIP
 - *2025.12*: &nbsp;🎉🎉 [StableV2V](https://ieeexplore.ieee.org/abstract/document/11272911) is accepted to TCSVT
@@ -43,6 +44,21 @@ If you are interested in pushing the boundaries of generative AI, please reach o
 - *2022.02*: &nbsp;🎉🎉 [ISVI](https://openaccess.thecvf.com/content/CVPR2022/papers/Zhang_Inertia-Guided_Flow_Completion_and_Style_Fusion_for_Video_Inpainting_CVPR_2022_paper.pdf) is accepted to CVPR 2022
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">JIVP</div><img src='images/femoral.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Practical Bone Structure Analysis Exploiting Anatomy Prior for Total Hip Arthroplasty](https://arxiv.org/pdf/2306.04579)
+
+**Kaidong Zhang**, Dong Liu, Xifu Shang, Ziyang Gan 
+
+[\[Paper\]](https://arxiv.org/pdf/2306.04579)
+[\[Code\]](https://github.com/hitachinsk/THA)
+<strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+
+The researchers propose an efficient bone structure annotation pipeline that combines non-learning-based segmentation (using graph-cut and gradient-based algorithms) with active-learning-based refinement to create a large-scale, high-quality THA dataset with minimal manual labeling.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/localdpo.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -163,21 +179,6 @@ ISVI is a novel flow-guided video inpainting system that integrates inertia into
 </div>
 
 # 📝 Arxiv Preprints
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2023</div><img src='images/femoral.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[A Dataset for Deep Learning-based Bone Structure Analyses in Total Hip Arthroplasty](https://arxiv.org/pdf/2306.04579)
-
-**Kaidong Zhang**, Ziyang Gan, Dong Liu, Xifu Shang
-
-[\[Paper\]](https://arxiv.org/pdf/2306.04579)
-[\[Code\]](https://github.com/hitachinsk/THA)
-<strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-
-The researchers propose an efficient bone structure annotation pipeline that combines non-learning-based segmentation (using graph-cut and gradient-based algorithms) with active-learning-based refinement to create a large-scale, high-quality THA dataset with minimal manual labeling.
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2023</div><img src='images/samed.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
