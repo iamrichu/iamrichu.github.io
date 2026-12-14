@@ -209,5 +209,5 @@ SAMed is the seminal work that utilizes Segment Anything Model (SAM) in multi-or
 - *2022.10*, Flow-Guided Transformer for Video Inpainting \| [\[video\]](https://course.zhidx.com/c/NDNlYWQyNmIyZjQwOTdhOWUzODM=)
 
 # 💻 Work Experiences
-- *2024.08 - 2026.09*, Taobao & Tmall Group (Alibaba Group), Senior Algorithm Engineer.
+- *2024.08 - 2026.09*, Taobao & Tmall Group (Alibaba Group), Senior Algorithm Engineer, advised by [Ying Chen](https://scholar.google.com/citations?user=NpTmcKEAAAAJ&hl=en).
 - *2020.08 - 2022.02*, Microsoft research Asia (MSRA), Research intern, China, advised by [Jingjing Fu](https://scholar.google.com/citations?user=w-6C7LkAAAAJ&hl=en).
