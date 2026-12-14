@@ -29,7 +29,7 @@ His research focuses on Multimodal AIGC, with specific interests in:
 
 He has published several papers in top-tier conferences and journals, including CVPR, ECCV, and TPAMI.
 
-If you are interested in pushing the boundaries of generative AI, please reach out to me at: richu@mail.ustc.edu.cn.
+If you are interested in pushing the boundaries of generative AI, please reach out to him at: richu@mail.ustc.edu.cn.
 
 
 # 🔥 News
