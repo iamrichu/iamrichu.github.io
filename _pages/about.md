@@ -45,7 +45,7 @@ If you are interested in pushing the boundaries of generative AI, please reach o
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">JIVP</div><img src='images/femoral.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">JIVP 2026</div><img src='images/femoral.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Practical Bone Structure Analysis Exploiting Anatomy Prior for Total Hip Arthroplasty](https://arxiv.org/pdf/2306.04579)
